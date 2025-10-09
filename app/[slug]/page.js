@@ -55,8 +55,6 @@ export default async function Video({ params }) {
   });
   const relatedData = Related.items;
 
-  console.log(videoData);
-
   return (
     <>
       <div className="ad1">
