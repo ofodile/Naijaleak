@@ -83,10 +83,12 @@ export default async function Video({ params }) {
           )}
 
           <h1 className="video-title">{videoData?.title || 'No title available'}</h1> 
-
-          <div className="ad3">
-            <Adcomponent3 /> 
-          </div>
+          
+          <a href="https://selar.com/seductscript">
+            <div className="ad3">
+              <img src="adpic.png" />
+            </div>
+          </a>
 
           <h2 className="related-h2">Related Posts</h2>
           <div className="related-container">
