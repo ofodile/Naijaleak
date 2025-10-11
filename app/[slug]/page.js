@@ -89,6 +89,10 @@ export default async function Video({ params }) {
               <img src="adpic.png" />
             </div>
           </a>
+          
+            <div className="ad3">
+              <div data-banner-id="1451221"></div>
+            </div>
 
           <h2 className="related-h2">Related Posts</h2>
           <div className="related-container">
